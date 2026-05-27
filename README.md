@@ -1,4 +1,4 @@
-<<<<<<< HEAD
+
 # Email Automation Script
 
 A Python-based email automation project that sends emails using Gmail SMTP and recipient data from a CSV file.  
@@ -329,10 +329,4 @@ Do not use this project for spam, phishing, or unsolicited bulk emails. Always r
 
 ---
 
-## License
 
-Made with Python for automation learning and portfolio building.
-=======
-# email-automation-script
-A Python email automation script that sends emails using Gmail SMTP, CSV recipient data, retry handling, delay control, and dry-run mode.
->>>>>>> 145c7a452bd38e4e39623dc563663a7c6a87de73
