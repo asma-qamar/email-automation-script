@@ -1,0 +1,4 @@
+This is a sample attachment file.
+
+You can attach files by passing their paths into EmailSender.send_email(... attachments=[Path("attachments/sample_attachment.txt")]).
+

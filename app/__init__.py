@@ -1,0 +1,2 @@
+"""Email automation script package."""
+
